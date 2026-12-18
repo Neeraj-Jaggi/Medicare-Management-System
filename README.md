@@ -32,23 +32,18 @@ Academic Second Year Project.
 Developer
 Developed as a College Final Year Project.
 
-Application Screenshots
-1. Dashboard
+Application Screenshots :-
+### 1. Dashboard
+![Dashboard](dashboard.png)
 
-"Dashboard" (dashboard.png)
+### 2. Patient Management
+![Patient Management](patient-management.png)
 
-2. Patient Management
+### 3. Doctor Management
+![Doctor Management](doctor-management.png)
 
-"Patient Management" (patient-management.png)
+### 4. Appointment Management
+![Appointment Management](appointment-management.png)
 
-3. Doctor Management
-
-"Doctor Management" (doctor-management.png)
-
-4. Appointment Management
-
-"Appointment Management" (appointment-management.png)
-
-5. Queue Management
-
-"Queue Management" (queue-management.png)
+### 5. Queue Management
+![Queue Management](queue-management.png)
